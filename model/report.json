@@ -1,0 +1,71 @@
+{
+  "usual mistakes": {
+    "Same GSTIN and bill number (VLOOKUP)": {
+      "bills": 9423,
+      "found %": 54.2,
+      "found or asked %": 54.2,
+      "wrong %": 0.02,
+      "asked %": 0
+    },
+    "Same, after cleaning the numbers, amount within ₹1": {
+      "bills": 9423,
+      "found %": 58.4,
+      "found or asked %": 58.4,
+      "wrong %": 0,
+      "asked %": 0
+    },
+    "DataPulse": {
+      "bills": 9423,
+      "found %": 97.9,
+      "found or asked %": 98.8,
+      "wrong %": 0.01,
+      "asked %": 0.8
+    }
+  },
+  "careless books": {
+    "Same GSTIN and bill number (VLOOKUP)": {
+      "bills": 9509,
+      "found %": 24.1,
+      "found or asked %": 24.1,
+      "wrong %": 0.35,
+      "asked %": 0
+    },
+    "Same, after cleaning the numbers, amount within ₹1": {
+      "bills": 9509,
+      "found %": 32.1,
+      "found or asked %": 32.1,
+      "wrong %": 0,
+      "asked %": 0
+    },
+    "DataPulse": {
+      "bills": 9509,
+      "found %": 94.2,
+      "found or asked %": 96.5,
+      "wrong %": 0.01,
+      "asked %": 2.4
+    }
+  },
+  "mistakes not in training": {
+    "Same GSTIN and bill number (VLOOKUP)": {
+      "bills": 9405,
+      "found %": 34.7,
+      "found or asked %": 34.7,
+      "wrong %": 0.15,
+      "asked %": 0
+    },
+    "Same, after cleaning the numbers, amount within ₹1": {
+      "bills": 9405,
+      "found %": 37.5,
+      "found or asked %": 37.5,
+      "wrong %": 0.03,
+      "asked %": 0
+    },
+    "DataPulse": {
+      "bills": 9405,
+      "found %": 95.3,
+      "found or asked %": 97,
+      "wrong %": 0.01,
+      "asked %": 1.7
+    }
+  }
+}

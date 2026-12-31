@@ -1,0 +1,19 @@
+{
+  "bias": -15.133,
+  "weights": {
+    "sameGstin": 3.968,
+    "samePan": 2.329,
+    "nearGstin": 2.024,
+    "nameLike": 2.087,
+    "numberSame": 12.028,
+    "serialSame": 14.27,
+    "numberLike": 3.349,
+    "amountSame": -0.165,
+    "amountClose": 2.71,
+    "taxSame": 1.159,
+    "sameDay": 4.667,
+    "dateClose": 1.753,
+    "daySwapped": 4.434,
+    "amountRare": 9.002
+  }
+}
